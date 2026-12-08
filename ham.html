@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Saya</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: system-ui, sans-serif; line-height: 1.6; color: #1f2937; background: #f9fafb; }
+    header { background: #111827; padding: 1rem; position: sticky; top: 0; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; }
+    nav a { color: #fff; text-decoration: none; }
+    section { max-width: 720px; margin: 0 auto; padding: 3rem 1.25rem; scroll-margin-top: 3.5rem; }
+    .hero { text-align: center; }
+    h1 { font-size: 2rem; }
+    h2 { margin-bottom: 0.75rem; }
+    button, .tombol {
+      display: inline-block; margin-top: 1rem; padding: 0.75rem 1.5rem;
+      background: #2563eb; color: #fff; border: 0; border-radius: 8px;
+      font-size: 1rem; cursor: pointer; text-decoration: none;
+    }
+    #pesan { margin-top: 0.75rem; }
+    footer { text-align: center; padding: 1.5rem; font-size: 0.9rem; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <h1>Selamat Datang!</h1>
+      <p>Ini adalah website sederhana pertama saya.</p>
+      <button id="sapa">Klik Saya</button>
+      <p id="pesan" aria-live="polite"></p>
+    </section>
+
+    <section id="tentang">
+      <h2>Tentang</h2>
+      <p>Tulis cerita singkat tentang Anda atau usaha Anda di sini.</p>
+    </section>
+
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <p>Hubungi saya lewat email.</p>
+      <a class="tombol" href="mailto:nama@example.com">Kirim Email</a>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="tahun"></span> Website Saya</footer>
+
+  <script>
+    document.getElementById('sapa').addEventListener('click', function () {
+      document.getElementById('pesan').textContent = 'Halo! Terima kasih sudah membuka ini yak.';
+    });
+    document.getElementById('tahun').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
